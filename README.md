@@ -37,6 +37,9 @@
   <img src="https://skillicons.dev/icons?i=docker,firebase,nginx,git,githubactions,bitbucket,mui&perline=10" />
 </p>
 
+### Design / Media
+<p> <img src="https://skillicons.dev/icons?i=figma,blender&perline=10" /> <img alt="DaVinci Resolve" src="https://skills.syvixor.com/api/icons?i=davinci" height="44" /> </p>
+
 ### E-commerce
 <p>
   <img src="https://skillicons.dev/icons?i=wordpress&perline=10" />
