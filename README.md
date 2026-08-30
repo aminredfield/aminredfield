@@ -10,7 +10,7 @@
 </p>
 
 <p align="left">
-  Based in Tashkent, Uzbekistan · Local and remote projects
+  Based in Tashkent, Uzbekistan · Available for selected local and remote client projects
 </p>
 
 <p align="left">
