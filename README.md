@@ -15,7 +15,7 @@
 
 <p align="left">
   <a href="https://aminredfield.uz"><strong>Portfolio</strong></a> ·
-  <a href="https://linkedin.com/in/amin-redfield-98a10b365">LinkedIn</a> ·
+  <a href="https://www.linkedin.com/in/amin-akhmedjanov-98a10b365/">LinkedIn</a> ·
   <a href="https://t.me/cntz_001">Telegram</a>
 </p>
 
@@ -35,22 +35,22 @@
 
 ## Selected work
 
-### United Building
-Corporate website, AI consultant, internal systems, Telegram automation and API integrations for a construction company.
+### [United Building](https://aminredfield.uz/en/projects/united-building)
+Corporate website, AI assistant, internal systems, Telegram automation and API integrations for a construction company.
 
-### Teal.Band
+### [COVEX](https://aminredfield.uz/en/projects/covex)
+Full-cycle development of a serviced-office platform: UX, frontend, backend, office catalogue, cost calculator, enquiry forms and production launch.
+
+### [Teal.Band](https://aminredfield.uz/en/projects/tealband)
 B2B survey platform used by more than 40 companies during my work on the product.
 
-### AsiaTrade
-E-commerce architecture, contractor coordination, implementation review and final acceptance.
+### [RetailVision](https://aminredfield.uz/en/projects/retailvision)
+Retail analytics dashboard with large data tables, visualisation, filters, import/export and real-time logic.
 
-### BARPO
-Brand identity, UI/UX, content and complete website development from scratch.
+### [MyBazar](https://aminredfield.uz/en/projects/mybazar)
+Marketplace frontend built with React and Next.js, including REST, GraphQL and Shopify API integrations.
 
-### AroundCA
-Custom tourism websites with Tripster integrations and replacement of a previous non-working implementation.
-
-More details and case studies: **https://aminredfield.uz/projects**
+More details and case studies: **https://aminredfield.uz/en/projects**
 
 ---
 
