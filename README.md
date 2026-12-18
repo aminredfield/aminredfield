@@ -10,13 +10,13 @@
 </p>
 
 <p align="left">
-  Based in Tashkent, Uzbekistan · Available for selected local and remote client projects
+  Based in Tashkent, Uzbekistan
 </p>
 
 <p align="left">
   <a href="https://aminredfield.uz"><strong>Portfolio</strong></a> ·
   <a href="https://www.linkedin.com/in/amin-akhmedjanov-98a10b365/">LinkedIn</a> ·
-  <a href="https://t.me/cntz_001">Telegram</a>
+  <a href="https://t.me/aminredfield">Telegram</a>
 </p>
 
 ---
@@ -34,6 +34,9 @@
 ---
 
 ## Selected work
+
+### [GS Planet / TezCode](https://gsplanet.uz)
+TezCode ID, an RFID inventory system (server, desktop app, Android scanners and 1C exchange), and the online store for the Vinceri and Aureya jewellery brands.
 
 ### [United Building](https://aminredfield.uz/en/projects/united-building)
 Corporate website, AI assistant, internal systems, Telegram automation and API integrations for a construction company.
@@ -90,6 +93,17 @@ The goal is not just to implement a specification, but to ship a system that wor
 ## Experience
 
 Commercial development since **2022**.
+
+| Period | Company | Role |
+| --- | --- | --- |
+| Nov 2026 — present | GS Planet / TezCode | Full-Stack Developer |
+| Jan 2026 — Nov 2026 | United Building | Full-Stack Developer & Product Engineer |
+| May 2025 — Dec 2025 | Independent project work | Frontend Developer |
+| Sep 2024 — May 2025 | MyBazar | Frontend Developer |
+| Jun 2024 — Oct 2024 | RetailVision | Frontend Developer |
+| Apr 2023 — Jul 2024 | Teal.Band | Full-Stack Developer |
+| Sep 2023 — Mar 2024 | Project-based work | Frontend / Shopify / Nuxt Developer |
+| Feb 2022 — Jan 2023 | Liberty Code | Web Developer |
 
 I work across the full delivery cycle: understanding the task, designing the solution, implementation, integrations, deployment and post-launch support.
 
