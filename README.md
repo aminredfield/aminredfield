@@ -35,9 +35,6 @@
 
 ## Selected work
 
-### [GS Planet / TezCode](https://gsplanet.uz)
-TezCode ID, an RFID inventory system (server, desktop app, Android scanners and 1C exchange), and the online store for the Vinceri and Aureya jewellery brands.
-
 ### [United Building](https://aminredfield.uz/en/projects/united-building)
 Corporate website, AI assistant, internal systems, Telegram automation and API integrations for a construction company.
 
