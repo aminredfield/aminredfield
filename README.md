@@ -96,8 +96,7 @@ Commercial development since **2022**.
 
 | Period | Company | Role |
 | --- | --- | --- |
-| Nov 2026 — present | GS Planet / TezCode | Full-Stack Developer |
-| Jan 2026 — Nov 2026 | United Building | Full-Stack Developer & Product Engineer |
+| Jan 2026 — present | United Building | Full-Stack Developer & Product Engineer |
 | May 2025 — Dec 2025 | Independent project work | Frontend Developer |
 | Sep 2024 — May 2025 | MyBazar | Frontend Developer |
 | Jun 2024 — Oct 2024 | RetailVision | Frontend Developer |
